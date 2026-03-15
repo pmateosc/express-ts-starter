@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "outDir": "./dist",
+    // Environment Settings
+    "module": "esnext",
+    "moduleResolution": "Bundler",
+    "target": "esnext",
+    "lib": ["esnext"],
+    "types": ["node"],
+    // Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true,
+
+    // Other
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["server/*"]
+    }
+  },
+  "exclude": ["node_modules"],
+  "include": ["server"],
+  "ts-node": {
+    "esm": true,
+  }
+}
