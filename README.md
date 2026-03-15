@@ -1,4 +1,4 @@
-## Introduction
+# base-express-typescript
 
 Project to use as base with express + typescript configuration so you can fork this to use in your personal projects.
 

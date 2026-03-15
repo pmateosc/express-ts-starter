@@ -33,6 +33,6 @@
   "exclude": ["node_modules"],
   "include": ["server"],
   "ts-node": {
-    "esm": true,
+    "esm": true
   }
 }
