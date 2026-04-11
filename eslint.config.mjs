@@ -1,8 +1,8 @@
 // @ts-check
 
-import eslint from '@eslint/js'
-import { defineConfig, globalIgnores } from 'eslint/config'
-import tseslint from 'typescript-eslint'
+import eslint from '@eslint/js';
+import { defineConfig, globalIgnores } from 'eslint/config';
+import tseslint from 'typescript-eslint';
 
 export default defineConfig(
   eslint.configs.recommended,
@@ -14,8 +14,8 @@ export default defineConfig(
       rules: {
         // override/add rules settings here, such as:
         // "astro/no-set-html-directive": "error"
-        'comma-dangle': ['error', 'always-multiline'],
+        'no-multiple-empty-lines': ['error', { max: 1, maxEOF: 0 }],
       },
     },
   ],
-)
+);

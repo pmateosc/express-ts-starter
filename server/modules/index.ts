@@ -1,1 +1,1 @@
-export { add } from './myFunc'
+export { add } from './myFunc.js';
