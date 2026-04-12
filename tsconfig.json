@@ -7,17 +7,9 @@
     "rootDir": "server",
     "strict": true,
     "skipLibCheck": true,
-    "noEmit": true,
+    "noEmit": false,
     "experimentalDecorators": true,
-    "emitDecoratorMetadata": true,
-    "baseUrl": "./",
-    "paths": {
-      "@/*": [
-        "server/*"
-      ]
-    }
+    "emitDecoratorMetadata": true
   },
-  "include": [
-    "server/**/*"
-  ]
+  "include": ["./server/**/*"]
 }
