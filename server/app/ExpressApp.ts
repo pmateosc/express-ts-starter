@@ -1,5 +1,6 @@
 import express from "express";
 import { Server } from "http";
+import { logger } from "../shared/logger.js";
 
 export class ExpressApp {
   private app: express.Express;
@@ -9,6 +10,14 @@ export class ExpressApp {
   constructor(port: number) {
     this.app = express();
     this.port = port || 8080;
+    this.app.use(express.json());
+    this.app.use(express.urlencoded({ extended: false }));
+
+    // Reject any unmatched route sending 400
+    this.app.use((req, res) => {
+      logger.warn({ method: req.method, url: req.url }, "Rejecting unmatched route");
+      res.status(400).send();
+    });
   }
 
   start() {
