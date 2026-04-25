@@ -11,5 +11,6 @@
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true
   },
-  "include": ["./server/**/*"]
+  "include": ["./server/**/*", "test/app/controllers/HealthController.test.ts", "test"],
+  "exclude": ["./server/**/*.test.ts", "test/**"]
 }

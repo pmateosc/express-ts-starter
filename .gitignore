@@ -3,3 +3,4 @@ dist
 .env
 server/app/routes
 .claude/
+coverage
