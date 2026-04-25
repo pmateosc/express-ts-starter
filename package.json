@@ -1,5 +1,5 @@
 {
-  "name": "base-express-typescript",
+  "name": "express-ts-starter",
   "version": "1.0.0",
   "description": "Base project for Express + TypeScript",
   "type": "module",
