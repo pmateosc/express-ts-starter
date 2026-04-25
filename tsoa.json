@@ -1,0 +1,14 @@
+{
+  "entryFile": "server/index.ts",
+  "noImplicitAdditionalProperties": "throw-on-extras",
+  "controllerPathGlobs": ["server/app/**/*Controller.ts"],
+  "spec": {
+    "outputDirectory": "server/app/routes",
+    "specVersion": 3
+  },
+  "routes": {
+    "routesDir": "server/app/routes",
+    "esm": true,
+    "iocModule": "server/shared/ioc/container.ts"
+  }
+}
