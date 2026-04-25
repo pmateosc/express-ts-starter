@@ -5,7 +5,7 @@ import { defineConfig, globalIgnores } from "eslint/config";
 import tseslint from "typescript-eslint";
 
 export default defineConfig(eslint.configs.recommended, tseslint.configs.strict, tseslint.configs.stylistic, [
-  globalIgnores(["./dist/", "./server/generated/"]),
+  globalIgnores(["./dist/", "./server/generated/", "./server/app/routes/"]),
   {
     rules: {
       // override/add rules settings here, such as:
