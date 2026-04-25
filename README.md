@@ -183,16 +183,6 @@ Create a file alongside its source counterpart under `test/`. For example, a con
 └── test/                     # Vitest unit tests (mirrors server/)
 ```
 
-## Contributing
-
-Contributions are welcome. If you'd like to suggest a change:
-
-1. Fork the repo and create your branch from `main`.
-2. Make your changes and ensure `pnpm build` and `pnpm test` pass.
-3. Open a pull request describing the motivation and the change.
-
-For larger changes, please open an issue first to discuss what you would like to change.
-
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
