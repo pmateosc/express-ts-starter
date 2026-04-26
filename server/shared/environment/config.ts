@@ -3,7 +3,7 @@ import "dotenv/config";
 
 const EnvSchema = z.object({
   NODE_ENV: z.enum(["development", "staging", "production", "test"]).default("development"),
-  LOG_LEVEL: z.string(),
+  LOG_LEVEL: z.enum(["fatal", "error", "warn", "info", "debug", "trace", "silent"]).default("info"),
   PORT: z.string().transform(Number).default(3000),
 });
 
