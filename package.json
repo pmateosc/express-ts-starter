@@ -36,11 +36,13 @@
   },
   "dependencies": {
     "@tsoa/runtime": "7.0.0-alpha.0",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "pino": "^10.3.1",
     "reflect-metadata": "^0.2.2",
     "swagger-ui-express": "^5.0.1",
     "tsoa": "7.0.0-alpha.0",
-    "tsyringe": "^4.10.0"
+    "tsyringe": "^4.10.0",
+    "zod": "^4.3.6"
   }
 }

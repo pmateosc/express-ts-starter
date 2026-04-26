@@ -1,8 +1,9 @@
 import { ExpressApp } from "./app/ExpressApp.js";
+import { env } from "./shared/environment/config.js";
 
 let expressApp: ExpressApp;
 try {
-  expressApp = new ExpressApp(Number(process.env.PORT));
+  expressApp = new ExpressApp(env.PORT);
   expressApp.start();
 } catch (error) {
   console.error(error);
