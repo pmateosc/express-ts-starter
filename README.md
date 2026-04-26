@@ -1,3 +1,5 @@
+![Logo](public/express-ts-starter.png)
+
 # Express TS Starter
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
